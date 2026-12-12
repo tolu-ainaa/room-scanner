@@ -6,12 +6,18 @@ Run with:  .venv\\Scripts\\python app.py   (or double-click "Start Room Scanner.
 from __future__ import annotations
 
 import csv
+import os
 import time
 from dataclasses import dataclass
 from pathlib import Path
 
 import cv2
-import gradio as gr
+
+# Keep uploads in our own folder, not the temp folder every Gradio app shares. Two apps (or two copies
+# of this one) writing the same upload at once locks the file on Windows: "video not playable".
+os.environ.setdefault("GRADIO_TEMP_DIR", str(Path(__file__).parent / ".gradio_tmp"))
+
+import gradio as gr  # noqa: E402  (must come after GRADIO_TEMP_DIR is set)
 import imageio_ffmpeg
 import torch
 from ultralytics import YOLOE

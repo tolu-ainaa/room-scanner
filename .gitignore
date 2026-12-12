@@ -5,3 +5,5 @@ __pycache__/
 *.pt
 *.ts
 *.mp4
+linkedin-post.md
+.gradio_tmp/
