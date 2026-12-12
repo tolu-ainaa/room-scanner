@@ -1,0 +1,7 @@
+.venv/
+models/
+outputs/
+__pycache__/
+*.pt
+*.ts
+*.mp4
