@@ -13,6 +13,21 @@ It runs locally in your browser and uses [YOLOE](https://docs.ultralytics.com/mo
 - **Find these objects (my list):** detects only the names you type. This is the most reliable mode.
 - **Prompt-free:** names everything it thinks it sees. Useful for brainstorming, but it makes mistakes.
 
+## Team mode (sports)
+
+Turn it on under **Settings → Team mode**. It finds every player, ignores people off the pitch
+(crowd, staff), and sorts players into teams by shirt colour, with no training needed:
+
+```
+Man United = red
+RB Leipzig = blue
+```
+
+Players are grouped by colour automatically, and each group is matched to the colour you typed.
+Keepers and referees, whose kits don't match either team, go to **Other**. The inventory shows how
+many players from each team are on screen. You can adjust how strict the pitch filter and the
+"Other" group are in the same settings section.
+
 ## Setup (Windows)
 
 You need Python 3.10+ and, ideally, an NVIDIA GPU. It also runs on the CPU, just more slowly.
